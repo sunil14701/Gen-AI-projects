@@ -1,0 +1,27 @@
+project: new reseach tool
+desc: copy and paste the news link and chat with that news 
+
+techstack: 
+    - langchain
+    - openAI
+    - streamlit(for POC's)
+
+why not use chatgpt and copy paste the whole article text and get your answers?
+    - copy pasteing articles in chatgpt is tedious
+    - we need an aggregate knowledge base 
+    - chatgpt word limit 
+
+working:
+    - we are making a tool so will call openai apis.
+    - will use chunking(block of text ) of data to get under the limit of openai tokens.
+        - how to find relevant chunks. you can just find the target words and select the chunks from the article. why? we will be needing semantic meaning for eg: calories in apple, apples revenue 2022. so we need to do semantic search 
+        - do semantic search, for this we will use word/sentence embeddings(helps in searching relevent chunk) and a vector database(perform faster search on db).
+
+libraries:
+    - pip install langchain
+
+usecase: 
+    - used in bloomberg to collate data from diff sources such as bank of america, jefferies, JP morgan, oppenheimer etc.
+
+prerequists:
+    - watch basic langchain source to get the idea of framework

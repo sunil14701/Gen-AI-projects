@@ -1,0 +1,5 @@
+for localhost:
+    - streamlit run app.py
+
+for http expose:
+    - ngrok start --config "./ngrok.yml" streamlit

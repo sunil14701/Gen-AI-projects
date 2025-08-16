@@ -1,0 +1,5 @@
+**/secrets.yaml
+**/__pyacache__/
+**/*.pyc
+**/.env
+**/ngrok.yml
